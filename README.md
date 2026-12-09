@@ -1,22 +1,22 @@
-# Image & Video Quality QA
+# Rating Operations & QA
 
-This demonstration documents a content-independent visual-quality assessment workflow.
+A generic operational checklist for consistent task handling.
 
-## Review dimensions
-- Overall quality/severity
-- Sharpness and blur
-- Pixelation/blockiness
-- Noise/grain
-- Color shift or exposure
-- Over-sharpening or over-smoothing
-- Other visible technical artifacts
-- Playback smoothness, when video is involved
+## Before rating
+- Confirm the correct queue and task instructions.
+- Check that required media/content loads.
+- Confirm the rating rubric and available labels.
 
-## Example 1–5 scale
-1. Bad — severe defects prevent reliable identification or understanding.
-2. Poor — subject remains identifiable, but a major defect is obvious.
-3. Fair — usable/acceptable, with multiple minor defects or room for improvement.
-4. Good with one visible minor artifact.
-5. No perceivable quality issue.
+## During rating
+- Apply rubric definitions consistently.
+- Keep judgments evidence-based.
+- Do not guess when required information is missing.
+- Use the project's reject/escalation path for blockers or safety concerns.
 
-Always apply the exact scale supplied by the active project. Do not judge the media based on whether its subject matter is appealing.
+## After rating
+- Check required fields before submission.
+- Report tool defects through the designated support channel.
+- Include only the task identifiers and diagnostic details permitted by the project.
+- Never include passwords, personal data, or confidential content in a public portfolio.
+
+This is a generic demonstration, not a reproduction of any company's internal SRT instructions.
