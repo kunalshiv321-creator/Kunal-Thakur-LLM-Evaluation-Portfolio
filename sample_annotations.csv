@@ -1,0 +1,3 @@
+sample_id,image_description,usable,short_caption,detailed_caption,tags,self_qa
+DEMO-001,"A red bicycle leaning against a brick wall beside a sidewalk",Yes,"A red bicycle leans against a brick wall.","A red bicycle with a black saddle and handlebars is parked on a paved sidewalk, leaning against a reddish-brown brick wall. No rider is visible.","none","Pass: factual, present tense, visible details only"
+DEMO-002,"A ceramic mug on a wooden desk beside a closed notebook",Yes,"A ceramic mug sits beside a closed notebook.","A light-colored ceramic mug sits on a wooden desk to the left of a closed notebook. The scene is viewed from slightly above, and no person is visible.","none","Pass: subject, position, and context included"

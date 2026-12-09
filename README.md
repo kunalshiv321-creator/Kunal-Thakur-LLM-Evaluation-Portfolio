@@ -1,12 +1,13 @@
-# LLM Evaluation
+# Image Annotation & Captioning
 
-This folder demonstrates evidence-based comparison of two fictional assistant responses.
+This demonstration follows a factual, visible-evidence-only approach.
 
-## Evaluation principles
-- Use the same user goal for both responses.
-- Assess relevance, correctness, clarity, instruction-following, and helpfulness.
-- Separate observed evidence from assumptions.
-- Explain preferences with specific examples from the responses.
-- Avoid claiming access to private model internals.
+## Workflow
+1. Check that the image is usable and the main subject can be identified.
+2. Write a concise short caption naming the main subject and action/state.
+3. Write a detailed caption covering visible attributes, spatial relationships, and relevant context.
+4. Apply only tags supported by the image and project-approved taxonomy.
+5. Run a self-QA pass for accuracy, neutrality, completeness, and unsupported assumptions.
 
-The source project workflow includes adapting a reference prompt naturally, evaluating each conversation, and then writing a side-by-side preference rationale. This public sample is independently authored and does not reproduce private task content.
+## Sample
+See `sample_annotations.csv`. All rows are fictional demonstrations; no client images are included.
