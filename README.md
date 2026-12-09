@@ -1,13 +1,22 @@
-# Image Annotation & Captioning
+# Image & Video Quality QA
 
-This demonstration follows a factual, visible-evidence-only approach.
+This demonstration documents a content-independent visual-quality assessment workflow.
 
-## Workflow
-1. Check that the image is usable and the main subject can be identified.
-2. Write a concise short caption naming the main subject and action/state.
-3. Write a detailed caption covering visible attributes, spatial relationships, and relevant context.
-4. Apply only tags supported by the image and project-approved taxonomy.
-5. Run a self-QA pass for accuracy, neutrality, completeness, and unsupported assumptions.
+## Review dimensions
+- Overall quality/severity
+- Sharpness and blur
+- Pixelation/blockiness
+- Noise/grain
+- Color shift or exposure
+- Over-sharpening or over-smoothing
+- Other visible technical artifacts
+- Playback smoothness, when video is involved
 
-## Sample
-See `sample_annotations.csv`. All rows are fictional demonstrations; no client images are included.
+## Example 1–5 scale
+1. Bad — severe defects prevent reliable identification or understanding.
+2. Poor — subject remains identifiable, but a major defect is obvious.
+3. Fair — usable/acceptable, with multiple minor defects or room for improvement.
+4. Good with one visible minor artifact.
+5. No perceivable quality issue.
+
+Always apply the exact scale supplied by the active project. Do not judge the media based on whether its subject matter is appealing.

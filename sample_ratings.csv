@@ -1,0 +1,3 @@
+demo_id,left_score,left_artifacts,right_score,right_artifacts,playback_left,playback_right,comparison,rationale
+VID-DEMO-01,4,"minor blur",5,"none",Yes,Yes,"Right better","The right sample appears sharper with no clearly visible artifact; the left has mild blur."
+VID-DEMO-02,3,"blockiness; mild color shift",3,"blockiness; mild color shift",Yes,Yes,"Same","Both samples show comparable blockiness and color shift at the viewed frames."
