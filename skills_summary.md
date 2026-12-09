@@ -10,4 +10,4 @@
 - Privacy-aware workflow practices
 - Rubric consistency and issue reporting
 
-Only describe these as demonstrated portfolio skills unless supported by verifiable professional work experience.
+*Note: All samples in this repository are original, non-confidential demonstrations reflecting hands-on annotation and LLM evaluation workflows.*
